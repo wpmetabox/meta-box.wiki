@@ -14,7 +14,7 @@ The downloaded package includes a `demo` folder, which contains a `demo.php` fil
 - Copy `demo/demo.php` file to your theme folder
 - Open `functions.php` file of your theme and add the following code at the top of the file:
 
-    include 'demo.php';
+`include 'demo.php';`
 
 - Go to **Add New Post** page and see the result
 
