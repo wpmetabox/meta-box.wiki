@@ -68,7 +68,7 @@ Each custom field has the following attributes:
 
 - `name`: name of the custom field.
 - `desc`: a short description explaining what it is. Optional.
-- `id`: id of the field, prefixed by `$prefix`. **It will be used to store in the database as the meta key**.
+- `id`: id of the field, prefixed by `$prefix`. (equal to 'name', so:) **It will be used to store in the database as the meta key**.
 - `type`: field type, including `text`, `textarea`, `checkbox`, `checkbox list`, `radio`, `select`, `wysiwyg`, `file`, `image`, `date`, `time`, `color`.
 - `options`: is used to declare an array of options for a some type of input (`select`, `radio`). Optional.
 - `std`: default value of the custom field. Optional.
