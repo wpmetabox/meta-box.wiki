@@ -55,6 +55,6 @@ If you put meta box script inside a sub-folder (for ex. `inc`), then the code wi
     require_once RWMB_DIR . '/meta-box.php';
     
     // Include the meta box definition (This is the file where you define meta boxes, see `demo/demo.php`)
-    include STYLESHEETPATH . '/meta-boxes.php';
+    include get_stylesheet_directory() . '/meta-boxes.php';
 
 **Note:** If you want to use your theme as a parent theme (i.e. not a child theme), please change `get_stylesheet_directory()` above to `get_template_directory()`.
