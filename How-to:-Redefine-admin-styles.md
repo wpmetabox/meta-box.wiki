@@ -1,6 +1,6 @@
 Currently the only way to remove/replace the default style definitions (a.k.a. jQueryUI Theme) is to write a custom plugin and remove/replace files on their hooks after _meta box core_ loaded them.
 
-The following plugin is untested:
+The following plugin is untested (the inspector works): Please remove this line, if you can confirm that it works.
 
 bc.. <?php
 /*
