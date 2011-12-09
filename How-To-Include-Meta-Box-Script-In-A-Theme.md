@@ -4,8 +4,8 @@ Though [Meta Box Script](http://www.deluxeblogtips.com/meta-box-script-for-wordp
 
 In **previous versions** of Meta Box Script (< 4.0), you can simply put the script files into theme folder and include 2 files:
 
-    include STYLESHEETPATH . 'meta-box-3.2.2.php';
-    include STYLESHEETPATH . 'meta-box-usage.php';
+    include get_stylesheet_directory_uri() . 'meta-box-3.2.2.php';
+    include get_stylesheet_directory_uri() . 'meta-box-usage.php';
 
 ## Include Meta Box Script version >= 4.0
 
