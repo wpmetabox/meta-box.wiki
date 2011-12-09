@@ -2,7 +2,7 @@ Currently the only way to remove/replace the default style definitions (a.k.a. j
 
 The following plugin is untested:
 
-<?php
+bc.. <?php
 /*
 Plugin Name: Meta Box Style Police
 Plugin URI: https://github.com/rilwis/meta-box.git
@@ -71,3 +71,4 @@ function meta_box_styles_inspector()
 }
 # Uncomment to inspect:
 # add_action( 'shutdown', 'meta_box_styles_inspector' );
+?>
