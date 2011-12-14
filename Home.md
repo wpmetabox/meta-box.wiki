@@ -9,3 +9,7 @@ Welcome to [Meta Box](http://www.deluxeblogtips.com/meta-box-script-for-wordpres
 ## Advanced
 
 1. [How To Include Meta Box Script In A Theme](https://github.com/rilwis/meta-box/wiki/How-To-Include-Meta-Box-Script-In-A-Theme)
+
+## Fork & Colaborate
+
+1. [How to keep your fork in sync with the master](https://github.com/rilwis/meta-box/wiki/Keep-your-Forks-in-sync)
