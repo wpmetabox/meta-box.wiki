@@ -42,3 +42,5 @@ git push -f origin master
 </pre>
 
 Credits for the tutorial: Mark Longair [@StackOverflow](http://stackoverflow.com/a/7244456/376483)
+
+_Note: Please save this tutorial in "Textile" format. Else the code disappears._
