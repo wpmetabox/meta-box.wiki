@@ -40,3 +40,5 @@ git push -f origin master
 # You only need to use the -f the first time after you've rebased.
 ?>
 </pre>
+
+Credits for the tutorial: Mark Longair [@StackOverflow](http://stackoverflow.com/a/7244456/376483)
