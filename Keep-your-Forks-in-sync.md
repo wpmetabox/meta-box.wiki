@@ -4,7 +4,6 @@ You'll need git GUI and git Bash. Both can be downloaded as a bundle [here](http
 
 <pre>
 <?php
-
 # In your local clone of your forked repository, you can add the original GitHub repository as a "remote". 
 # ("Remotes" are like nicknames for the URLs of repositories - origin is one, for example.) 
 # Then you can fetch all the branches from that upstream repository, and rebase your work to continue 
@@ -37,6 +36,7 @@ git rebase upstream/master
 # your own forked repository on GitHub. You'd do that with:
 
 git push -f origin master
-You only need to use the -f the first time after you've rebased.
+
+# You only need to use the -f the first time after you've rebased.
 ?>
 </pre>
