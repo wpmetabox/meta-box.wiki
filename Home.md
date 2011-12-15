@@ -8,7 +8,7 @@ Welcome to [Meta Box](http://www.deluxeblogtips.com/meta-box-script-for-wordpres
 
 ## Advanced
 
-1. [How To Include Meta Box Script In A Theme](https://github.com/rilwis/meta-box/wiki/How-To-Include-Meta-Box-Script-In-A-Theme)
+1. [How To Include Meta Box Script In A Theme](https://github.com/rilwis/meta-box/wiki/How-To:-Include-Meta-Box-Script-In-A-Theme)
 
 ## Fork & Colaborate
 
