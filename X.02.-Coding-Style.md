@@ -2,7 +2,9 @@ The purpose of this document is to show contributors how the meta box class is w
 
 ## The 10 coding style rules
 
-Please try to stick as much as possible to the following _rules_. No one will judge you, if you forgot about some rule somewhere, but please make our all live as easy as possible, so we don't need to get back and make coding style commits after you commited some valueable lines of code. Thank you.
+Please try to stick as much as possible to the following _rules_. No one will judge you, if you forgot about some rule somewhere, but please make our all live as easy as possible, so we don't need to get back and make coding style commits after you commited some valueable lines of code. 
+
+**Thank you!**
 
 ### 1. Tabs, not Spaces
 
@@ -10,8 +12,8 @@ Please, _don't use spaces_ to intend code. This makes it extremely hard to navig
 
 ### 2. Comments
 
-* 1st) Document/Comment language is *always english*.
-* 2st) Document *a lot*. It's always better to overdocument a method, than to not document it. If you think "it must be bad code, if I need to document it", then you're _wrong_. It's always easier to read what the idea is in plain english text, than to guess what somebody thought some lines of code should do. There're dozens of different ways to for e.g. interact with an array and contributers are on different levels of knowledge and have different habits of how to achieve some result. So: Comment and document your code for others.
+* 1st) Document/Comment language is **always english**.
+* 2st) Document **a lot**. It's always better to overdocument a method, than to not document it. If you think "it must be bad code, if I need to document it", then you're _wrong_. It's always easier to read what the idea is in plain english text, than to guess what somebody thought some lines of code should do. There're dozens of different ways to for e.g. interact with an array and contributers are on different levels of knowledge and have different habits of how to achieve some result. So: Comment and document your code for others.
 * 3nd) Don't use `/**` for multiline comments inside methods/functions as the Github syntax highlighter would make it look like a functions docBlock
 
 <pre>
