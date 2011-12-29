@@ -68,3 +68,14 @@ $output = "Some example {$var_b} string";
 // Wrong:
 $output = 'Some example ' . strtoupper( $var_b ) . ' string';
 </pre>
+
+### 7. Jedi coding
+
+Please always put the value to check in front of the var that you want to check against.
+
+<pre>
+// Right:
+if ( 'string' === $string ) { [...] }
+// Wrong:
+if ( $string === 'string' ) { [...] }
+</pre>
