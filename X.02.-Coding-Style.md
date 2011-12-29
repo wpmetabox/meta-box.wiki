@@ -92,3 +92,34 @@ if ( 'string' === $string ) { [...] }
 // Wrong:
 if ( $string === 'string' ) { [...] }
 </pre>
+
+### 8. php docBlocks
+
+In order to provide the best information for you (through your IDE), we add docBlocks to every function. We use line breaks between different parts of the blocks. To separate @type we use spaces instead of tabs as not every IDE plays well with tabs, even when it looks better with tabs.
+
+<pre>
+/**
+ * Function/Method Name
+ * Multiline explanation
+ * [linebreak]
+ * @param string $argument_name Explanation
+ * [linebreak]
+ * @return typeof $name Explanation
+ */
+</pre>
+
+### 9. Comments
+
+* 1st) Document/Comment language is *always english*.
+* 2st) Document *a lot*. It's always better to overdocument a method, than to not document it.
+* 3nd) Don't use `/**` for multiline comments inside methods/functions as the Github syntax highlighter would make it look like a functions docBlock
+
+<pre>
+// Comment a single line
+// and the same goes for multilines inside functions or methods
+# If you only want to comment something internal, please use this style of comment
+# @internal helps as much as @todo or FIXME statements
+# Use them if you want to mark something as improvement for a future version
+# Some internal note for other developers for e.g. when you're stuck and other shall continue working on this
+# Or if you found a @todo bug or FIXME possible minetrap and want to mark it.
+</pre>
