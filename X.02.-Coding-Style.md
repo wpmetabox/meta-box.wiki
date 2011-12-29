@@ -111,7 +111,7 @@ In order to provide the best information for you (through your IDE), we add docB
 ### 9. Comments
 
 * 1st) Document/Comment language is *always english*.
-* 2st) Document *a lot*. It's always better to overdocument a method, than to not document it.
+* 2st) Document *a lot*. It's always better to overdocument a method, than to not document it. If you think "it must be bad code, if I need to document it", then you're _wrong_. It's always easier to read what the idea is in plain english text, than to guess what somebody thought some lines of code should do. There're dozens of different ways to for e.g. interact with an array and contributers are on different levels of knowledge and have different habits of how to achieve some result. So: Comment and document your code for others.
 * 3nd) Don't use `/**` for multiline comments inside methods/functions as the Github syntax highlighter would make it look like a functions docBlock
 
 <pre>
