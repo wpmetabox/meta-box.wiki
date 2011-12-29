@@ -15,4 +15,4 @@ Welcome to [Meta Box](http://www.deluxeblogtips.com/meta-box-script-for-wordpres
 ## Fork & Colaborate
 
 1. [How to: keep your fork in sync with the master](https://github.com/rilwis/meta-box/wiki/X.01.-Keep-your-Forks-in-sync)
-1. [Coding Style](https://github.com/rilwis/meta-box/wiki/_new?wiki[name]=X.02.%20Coding%20Style)
+1. [Coding Style](https://github.com/rilwis/meta-box/wiki/X.02.-Coding-Style)
