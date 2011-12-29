@@ -34,6 +34,8 @@ We use a lot of spaces to better separate code and avoid overlooking a negotiati
 
 ### 6. Brackets on new lines
 
+This only is valid for `.php` and `.js`, but _not_ for `.css` files.
+
 Even if this stretches code in length, it's a much better reading experience, so we decided to move brackets on the same intend level as their switches, function names, etc.
 
 <pre>
