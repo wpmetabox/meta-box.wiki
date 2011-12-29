@@ -32,6 +32,17 @@ public function MyCammelCaseFunctionName() { [...] }
 
 We use a lot of spaces to better separate code and avoid overlooking a negotiation like `!` in front of a var or similar.
 
+<pre>
+// Space before and after negotiations
+if ( ! $condition )
+// Spaces before and after round brackets
+foreach ( $args as $arg )
+// No space between else and if and class methods/vars
+elseif ( $this->whatever )
+// No space between "self" and "::" for static class methods or vars
+elseif ( self::$whatever )
+</pre>
+
 ### 6. Brackets on new lines
 
 This only is valid for `.php` and `.js`, but _not_ for `.css` files.
