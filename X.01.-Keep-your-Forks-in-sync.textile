@@ -1,6 +1,6 @@
 This guide shows you how to connect your fork with the master repository @rilwis. If you follow the code lines below, you can update your repository with all changes made to the main repository.
 
-You'll need git GUI and git Bash. Both can be downloaded as a bundle [here](http://code.google.com/p/msysgit/downloads/list).
+You'll need git GUI and git Bash. Both can be downloaded as a bundle "here":http://code.google.com/p/msysgit/downloads/list .
 
 <pre>
 <?php
