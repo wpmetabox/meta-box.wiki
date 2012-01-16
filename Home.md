@@ -8,11 +8,11 @@ Welcome to [Meta Box](http://www.deluxeblogtips.com/meta-box-script-for-wordpres
 
 ## Advanced
 
-1. [How To: Include Meta Box Script In A Theme](https://github.com/rilwis/meta-box/wiki/2.01.-How-To:-Include-Meta-Box-Script-In-A-Theme)
+1. [How To: Include Meta Box Script In A Theme](https://github.com/rilwis/meta-box/wiki/2.01-How-To:-Include-Meta-Box-Script-In-A-Theme)
 1. [How To: Redefine Admin Styles](https://github.com/rilwis/meta-box/wiki/2.02.-How-To:-Redefine-admin-styles)
 1. [How To: Redefine jQuery UI Script options](https://github.com/rilwis/meta-box/wiki/2.03.-How-to:-Redefine-jQuery-UI-scripts)
 
-## Fork & Colaborate
+## Fork & Collaborate
 
 1. [How to: keep your fork in sync with the master](https://github.com/rilwis/meta-box/wiki/X.01.-Keep-your-Forks-in-sync)
 1. [Coding Style](https://github.com/rilwis/meta-box/wiki/X.02.-Coding-Style)
