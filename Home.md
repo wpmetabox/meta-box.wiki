@@ -1,3 +1,5 @@
+We moved the Wiki to our new [Knowledge Base at TenderApp](https://meta-box.tenderapp.com/kb).
+
 Welcome to [Meta Box](http://www.deluxeblogtips.com/meta-box-script-for-wordpress/) Wiki.
 
 ## Basic
