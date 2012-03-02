@@ -2,6 +2,6 @@
 
 ***
 
-### For the documentation, please visit: http://www.deluxeblogtips.com/meta-box/documentation
+### For the documentation, please visit: http://www.deluxeblogtips.com/meta-box/docs
 
 ***
