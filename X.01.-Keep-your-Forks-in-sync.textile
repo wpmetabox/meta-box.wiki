@@ -43,4 +43,6 @@ git push -f origin master
 
 Credits for the tutorial: "Mark Longair @StackOverflow":http://stackoverflow.com/a/7244456/376483
 
+NOTE: After following all the steps, keep in mind that if your "now-in-sync fork" happens to be a submodule for another project, that super-project will run into some troubles which will need to be resolved: http://stackoverflow.com/questions/2155887/git-submodule-head-reference-is-not-a-tree-error
+
 _Note: Please save this tutorial in "Textile" format. Else the code disappears._
