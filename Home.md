@@ -1,7 +1,1 @@
-### This wiki is used for developers only.
-
-***
-
-### For the documentation, please visit: http://www.deluxeblogtips.com/meta-box/getting-started/
-
-***
+For the documentation, please visit: https://metabox.io/docs/
